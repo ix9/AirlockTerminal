@@ -33,6 +33,9 @@ Runs on Windows, macOS and Linux.
 **Copy a command from the chat, check it in the airlock, then run it**
 ![Claude chat beside the terminal, with a command in the airlock](docs/screenshots/claude-chat.png)
 
+**Ask AI: describe a command and a local model writes it**
+![The command palette with a command suggested by a local model](docs/screenshots/ask-ai.png)
+
 **Runsheet: edit scripts and run them block by block**
 ![A shell script open in the Runsheet](docs/screenshots/runsheet.png)
 
