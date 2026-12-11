@@ -9,6 +9,39 @@ Runs on Windows, macOS and Linux.
 
 > Status: early development. See [docs/OBJECTIVE.md](docs/OBJECTIVE.md).
 
+## Features
+- **The airlock:** commands copied from the chat wait here for you to check and edit. Running one
+  on a server tagged PROD asks you to confirm first.
+- **SSH and PowerShell remoting:** save servers and open them as terminal tabs, over SSH (using
+  your own `~/.ssh` setup and keys) or PowerShell, through WinRM or SSH. Tag them PROD, TEST or DEV.
+- **Snippets in git:** keep commands in GitHub or any other git repo, shared with your team or just
+  for you. Each one is a Markdown file.
+- **Ask AI, with a local model:** press `Cmd+K` (`Ctrl+Shift+K` on Windows and Linux), describe what
+  you want, and get a command you can edit. It works with LM Studio, Ollama or any other
+  OpenAI-style server, so questions stay on your machine when the model does.
+- **Command history:** each tab remembers what ran in it. Search or browse it from the same palette,
+  along with your snippets and runsheets.
+- **Suggestions as you type:** the rest of a command, from your history or the local model.
+- **Runsheets:** open a folder of scripts and Markdown runbooks, edit them, and run them a block at a
+  time.
+- **Also:** a scratchpad with side-by-side compare, a Web tab, an AWS profile picker, Claude usage
+  meters, six themes, and a side pane that folds away.
+
+## Screenshots
+*Example data throughout; the chat is illustrative.*
+
+**Copy a command from the chat, check it in the airlock, then run it**
+![Claude chat beside the terminal, with a command in the airlock](docs/screenshots/claude-chat.png)
+
+**Runsheet: edit scripts and run them block by block**
+![A shell script open in the Runsheet](docs/screenshots/runsheet.png)
+
+**Snippets: shared with your team through git**
+![Team and Personal snippets](docs/screenshots/snippets.png)
+
+**Remotes: SSH and PowerShell servers, tagged by environment**
+![The Remotes list](docs/screenshots/remotes.png)
+
 ## Run from source
 Requires Node.js 24+. On Linux, also `python3`, `make` and `g++` (to build node-pty).
 
